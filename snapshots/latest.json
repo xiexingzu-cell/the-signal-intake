@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-11-30T02:47:59.737772Z",
+  "generated_at": "2026-11-30T03:19:37.280985Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -13,6 +13,34 @@
       "source_id": "bbc_world",
       "published_at": "2026-11-30T02:41:45Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-b34a3319dd875a0c",
+      "category": "world",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-11-30T02:40:09Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-253093ecb6053a7c",
+      "category": "world",
+      "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+      "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy Hydro warned t…",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-11-30T02:26:21Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/f80a67ee3d6d93fda75cbcd20a2509059a8dea24/733_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=07364cb4b871bf0b47da0755c3a847d1",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -116,6 +144,20 @@
       "importance_score": 72
     },
     {
+      "id": "rss-d88141d7b77584e9",
+      "category": "world",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-11-30T00:01:40Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544d/live/68897d80-e9a6-11f1-b880-15b494ba858d.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
       "id": "rss-171888ebee3fcfe7",
       "category": "finance",
       "title": "What's a tax code? And why you should check yours",
@@ -158,20 +200,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-66df0f3740fb88b6",
-      "category": "world",
-      "title": "Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’",
-      "summary": "State branch will also lose revenue from MPs with number of seats tumbling from 56 to single digits with 70% of the ballots counted Get our daily political email , free app or daily news podcast Victorian Labor…",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-11-29T23:52:27Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/be6dd1ca5b50cdc0eb936b8ee6e63c7885bce78d/237_0_6525_5223/master/6525.jpg?width=140&quality=85&auto=format&fit=max&s=f16df8a6d435d1903bc66833f76e576c",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-ac8d7dafa0605158",
       "category": "world",
       "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
@@ -181,20 +209,6 @@
       "source_id": "guardian_world",
       "published_at": "2026-11-29T23:47:35Z",
       "image_candidate": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-d18a41808fa5bbed",
-      "category": "world",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-11-29T23:19:35Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -340,43 +354,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-899d38ce72149f18",
+      "id": "rss-d18a41808fa5bbed",
       "category": "world",
-      "title": "Spain’s conservative People’s Party celebrates election victory",
-      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-11-29T23:19:13Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-5c8e71a2fdd61ddf",
-      "category": "world",
-      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
-      "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-11-29T23:08:20Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-1b65e41d6069285b",
-      "category": "world",
-      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-      "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-11-29T22:59:53Z",
-      "image_candidate": null,
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-11-29T23:19:35Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -464,6 +450,48 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
+    },
+    {
+      "id": "rss-899d38ce72149f18",
+      "category": "world",
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-11-29T23:19:13Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-5c8e71a2fdd61ddf",
+      "category": "world",
+      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-11-29T23:08:20Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-1b65e41d6069285b",
+      "category": "world",
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-11-29T22:59:53Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
     },
     {
       "id": "rss-da97bde87c75fe97",
@@ -704,20 +732,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-335ee6769d1ed070",
-      "category": "world",
-      "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-      "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
-      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle · World",
-      "source_id": "dw_world",
-      "published_at": "2026-11-29T19:14:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-1d9d5d6cbe77917b",
       "category": "world",
       "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
@@ -741,20 +755,6 @@
       "source_id": "guardian_world",
       "published_at": "2026-11-29T18:33:17Z",
       "image_candidate": "https://i.guim.co.uk/img/media/6d75338197b0b7a838de04620dd816fe7f4faac6/477_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=33ee53e30c05a18745476f8301c4fc2d",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-702017211c1f3b43",
-      "category": "world",
-      "title": "Switzerland votes to ease strict restrictions on arms exports",
-      "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a…",
-      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-11-29T18:02:14Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ad8f9bdf32cff8c9bf43defd6ecc004997469b1c/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=2a2b91f8e7d140c2e14ac20f124b7583",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
@@ -802,20 +802,6 @@
       "importance_score": 69
     },
     {
-      "id": "rss-7fe5a12658c19c7c",
-      "category": "finance",
-      "title": "Who will reap the riches of the AI Gilded Age?",
-      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his…",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-11-29T11:00:07Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=31f1c0198818522221791103493857de",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
-    },
-    {
       "id": "rss-d651617347a8b65a",
       "category": "finance",
       "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -825,6 +811,20 @@
       "source_id": "cnbc_finance",
       "published_at": "2026-11-29T13:00:01Z",
       "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
+      "id": "rss-7fe5a12658c19c7c",
+      "category": "finance",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his…",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-11-29T11:00:07Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=31f1c0198818522221791103493857de",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -869,7 +869,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ec/live/300faf20-e991-11f1-9d1c-4dcc8fcde666.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 67
     },
     {
       "id": "rss-56b9dc6fdc2429a3",
@@ -883,7 +883,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b4e/live/1cd3fdb0-ea7e-11f1-99b6-a35a62fa4264.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 67
     },
     {
       "id": "rss-61ee60a9181a882f",

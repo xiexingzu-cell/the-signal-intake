@@ -47,10 +47,10 @@
     "finance": 18,
     "ai": 16
   },
-  "period_start": "2026-11-27T02:47:59.737772+00:00",
-  "period_end": "2026-11-30T02:47:59.737772+00:00",
+  "period_start": "2026-11-27T03:19:37.280985+00:00",
+  "period_end": "2026-11-30T03:19:37.280985+00:00",
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-11-30T02:47:59.737772Z",
+  "generated_at": "2026-11-30T03:19:37.280985Z",
   "snapshot_entries": 84,
   "preview_only": true
 }
