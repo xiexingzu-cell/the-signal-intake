@@ -1,18 +1,32 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-03T21:02:39.385829Z",
+  "generated_at": "2026-12-03T21:27:46.190042Z",
   "provider": "github_actions_rss",
   "entries": [
     {
       "id": "rss-cf8dccd17ea9179e",
       "category": "world",
-      "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-      "summary": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US durin…",
+      "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
+      "summary": "Senate majority leader promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jense…",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-03T20:51:15Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17",
+      "published_at": "2026-12-03T21:22:59Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=140&quality=85&auto=format&fit=max&s=7543fc9a1d68b0482fa3769b04ab2935",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-45661b8941e1b127",
+      "category": "finance",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-03T21:15:15Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -55,20 +69,6 @@
       "source_id": "guardian_world",
       "published_at": "2026-12-03T20:12:48Z",
       "image_candidate": "https://i.guim.co.uk/img/media/19a7a8da1e77b8c5026948084fa62c888b4d7b26/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=4cb500c8181fdcabc9b6d7f1d7da6776",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-45661b8941e1b127",
-      "category": "finance",
-      "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-      "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-03T20:11:57Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -312,6 +312,34 @@
       "importance_score": 72
     },
     {
+      "id": "rss-0d0a96041641b203",
+      "category": "finance",
+      "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-03T21:25:14Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-f6b3bd6523e6eeb3",
+      "category": "finance",
+      "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
+      "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-03T21:22:49Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
       "id": "rss-aa7fb4a0a52b9af4",
       "category": "ai",
       "title": "Two intact royal tombs discovered in Guatemalan jungle",
@@ -466,20 +494,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-5a5e8a39ff4d856a",
-      "category": "finance",
-      "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-      "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
-      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-03T17:12:30Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-993f4e5de6bebd93",
       "category": "finance",
       "title": "The Briefing Room",
@@ -520,6 +534,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
+    },
+    {
+      "id": "rss-5a5e8a39ff4d856a",
+      "category": "finance",
+      "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-03T17:12:30Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
     },
     {
       "id": "rss-a874373c84227709",
@@ -1371,34 +1399,6 @@
       "source_id": "bbc_technology",
       "published_at": "2026-12-02T17:43:28Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
-    },
-    {
-      "id": "rss-4cbabd0f8e0e2c1a",
-      "category": "finance",
-      "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-      "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-02T17:39:37Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
-    },
-    {
-      "id": "rss-35939c4cde949ace",
-      "category": "finance",
-      "title": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
-      "summary": "‘Oracle of Omaha’ spent more than six decades buying shares in some of world’s most familiar brands Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and ‘swimming naked’: Warren Buffe…",
-      "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-02T16:43:06Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/71cd81cd7c7dba35fd78045de3a2257757e10f14/86_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=6f474fa666a801168e4d7b50e5072213",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 65
