@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-04T10:42:57.398990Z",
+  "generated_at": "2026-12-04T10:59:32.140609Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -11,7 +11,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Business",
       "source_id": "bbc_business",
-      "published_at": "2026-12-04T10:18:39Z",
+      "published_at": "2026-12-04T10:51:22Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -20,12 +20,12 @@
     {
       "id": "rss-63c2a6ab36bf6746",
       "category": "world",
-      "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Ukraine ⁠struck Russian military-industrial facilities in ⁠Russia’s ⁠Nizhny ​Novgorod a…",
+      "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+      "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Sweden’s prime minister Ulf Kristersson said his ⁠new centre-right government will prio…",
       "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-04T10:14:10Z",
+      "published_at": "2026-12-04T10:47:38Z",
       "image_candidate": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=140&quality=85&auto=format&fit=max&s=ab7e036e4db37a17ac7e34ce4574f4bc",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -55,6 +55,20 @@
       "source_id": "guardian_world",
       "published_at": "2026-12-04T10:00:41Z",
       "image_candidate": "https://i.guim.co.uk/img/media/06dc32b78472032017da32f34b9284632b5889ea/157_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=2a023605c07cd90bcb7f2dc366bf6e63",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-a91cfb3639088a0d",
+      "category": "world",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-04T09:59:28Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -110,7 +124,7 @@
       "source": "BBC News · World",
       "source_id": "bbc_world",
       "published_at": "2026-12-04T09:21:24Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b542/live/07a81670-efc8-11f1-99a1-253766e7ad8b.jpg",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -119,7 +133,7 @@
       "id": "rss-7b2c04727db65869",
       "category": "world",
       "title": "Number of youth mobility scheme places in UK for each EU country revealed",
-      "summary": "Exclusive: Only 15,000 young people from France to come to Britain under scheme – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each…",
+      "summary": "Exclusive: Only 15,000 young people from France to come to Britain under the agreement – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young peopl…",
       "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
@@ -237,20 +251,6 @@
       "source_id": "guardian_world",
       "published_at": "2026-12-04T07:00:38Z",
       "image_candidate": "https://i.guim.co.uk/img/media/5debff3ec859d94c1e0af16f228fdd28ef32cba6/468_0_4664_3733/master/4664.jpg?width=140&quality=85&auto=format&fit=max&s=90ff1f33066159fd891a1a34082f2cb3",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-e48f2b6c23fa775d",
-      "category": "world",
-      "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds",
-      "summary": "Exclusive: NHS scheme to improve immunisation rates risks making health inequalities worse, says doctors’ chief GP practices in the richest areas of England receive 15 times more funding to improve vaccination…",
-      "url": "https://www.theguardian.com/society/2026/dec/04/gps-in-rich-parts-of-england-get-15-times-more-money-to-boost-child-vaccination-than-poorest-areas-study-finds",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-04T07:00:38Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/e7b65f21db9d3e23baede93ffb1e0fec003810be/364_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=3544f2d62e56898c304dffed01be47f9",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -676,20 +676,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-482ba59738530064",
-      "category": "finance",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-03T22:51:27Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-12d55e7e931a1f39",
       "category": "ai",
       "title": "Could AI be used to predict pregnancy complications?",
@@ -774,15 +760,15 @@
       "importance_score": 69
     },
     {
-      "id": "rss-06ce48c0daf7cfd6",
-      "category": "ai",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-03T22:46:16Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+      "id": "rss-482ba59738530064",
+      "category": "finance",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-03T22:51:27Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 69
@@ -830,18 +816,18 @@
       "importance_score": 69
     },
     {
-      "id": "rss-3e132c1ef0fc0360",
-      "category": "finance",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-03T18:53:03Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "id": "rss-06ce48c0daf7cfd6",
+      "category": "ai",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-03T22:46:16Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-3c957b4b80ed4b88",
@@ -998,6 +984,20 @@
       "importance_score": 68
     },
     {
+      "id": "rss-3e132c1ef0fc0360",
+      "category": "finance",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-03T18:53:03Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
       "id": "rss-cb84d5e535558cf0",
       "category": "finance",
       "title": "'There's nothing tangible in this Budget - it's performative empathy'",
@@ -1049,20 +1049,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-03T15:07:38Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e76/live/682ac1a0-ef0a-11f1-bd44-5519a705eaf5.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
-    },
-    {
-      "id": "rss-af55a975da928b2d",
-      "category": "finance",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-03T14:55:41Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -1222,15 +1208,15 @@
       "importance_score": 67
     },
     {
-      "id": "rss-b03f646fdeb69c79",
-      "category": "ai",
-      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-      "summary": "Flock is realizing that mass surveillance has a PR problem.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-03T14:50:20Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
+      "id": "rss-af55a975da928b2d",
+      "category": "finance",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-03T14:55:41Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 67
@@ -1276,6 +1262,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 67
+    },
+    {
+      "id": "rss-b03f646fdeb69c79",
+      "category": "ai",
+      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+      "summary": "Flock is realizing that mass surveillance has a PR problem.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-03T14:50:20Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 66
     },
     {
       "id": "rss-ab588bf038e29935",

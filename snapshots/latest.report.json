@@ -22,8 +22,8 @@
     "guardian_world:rejected": 3,
     "aljazeera_world:feed_items": 25,
     "aljazeera_world:accepted": 25,
-    "dw_world:feed_items": 13,
-    "dw_world:accepted": 13,
+    "dw_world:feed_items": 12,
+    "dw_world:accepted": 12,
     "techcrunch_ai:feed_items": 20,
     "techcrunch_ai:accepted": 20,
     "ars_technica:feed_items": 20,
@@ -39,7 +39,7 @@
     "mit_ai_overseas:accepted": 4,
     "mit_ai_overseas:rejected": 46
   },
-  "total_accepted": 255,
+  "total_accepted": 254,
   "selected": 100,
   "category_counts": {
     "finance": 30,
@@ -47,10 +47,10 @@
     "quant": 25,
     "ai": 30
   },
-  "period_start": "2026-12-01T10:42:57.398990+00:00",
-  "period_end": "2026-12-04T10:42:57.398990+00:00",
+  "period_start": "2026-12-01T10:59:32.140609+00:00",
+  "period_end": "2026-12-04T10:59:32.140609+00:00",
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-04T10:42:57.398990Z",
+  "generated_at": "2026-12-04T10:59:32.140609Z",
   "snapshot_entries": 100,
   "preview_only": true
 }
