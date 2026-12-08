@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-08T07:10:56.113128Z",
+  "generated_at": "2026-12-08T07:34:00.151717Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -48,7 +48,7 @@
     {
       "id": "rss-496b9652579b0492",
       "category": "world",
-      "title": "Woolworths online shopping shut down after second cyber-attack",
+      "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
       "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths h…",
       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
       "source": "The Guardian · World",
@@ -256,20 +256,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-1454dfc4228d1b0b",
-      "category": "world",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-08T03:23:34Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-726e676cdf557f71",
       "category": "world",
       "title": "Attacks on water systems are now a common feature of war",
@@ -424,15 +410,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-61f779929b5f475c",
+      "id": "rss-1454dfc4228d1b0b",
       "category": "world",
-      "title": "UK to enforce under-16 social media ban from May 2027",
-      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-08T03:26:32Z",
-      "image_candidate": null,
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-08T03:23:34Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -592,6 +578,20 @@
       "importance_score": 71
     },
     {
+      "id": "rss-61f779929b5f475c",
+      "category": "world",
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-08T03:26:32Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
       "id": "rss-ed9e0b51b7e50640",
       "category": "world",
       "title": "India’s Modi mocked over staged ‘act of devotion’",
@@ -648,20 +648,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-f4bbeef1469b43de",
-      "category": "ai",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-07T23:21:34Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-413914c438e9a3ce",
       "category": "finance",
       "title": "Social media to be banned for under-16s from May",
@@ -688,6 +674,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
+    },
+    {
+      "id": "rss-f4bbeef1469b43de",
+      "category": "ai",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-07T23:21:34Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
     },
     {
       "id": "rss-c0922a344408869a",
@@ -900,20 +900,6 @@
       "importance_score": 68
     },
     {
-      "id": "rss-84bb0216d5c4beec",
-      "category": "ai",
-      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
-      "summary": "The new GT-S is more performance-focused than the Grand Touring.",
-      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-07T15:15:45Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
-    },
-    {
       "id": "rss-91aaccb5a0780b87",
       "category": "finance",
       "title": "I save £10k a year in childcare by crossing the border",
@@ -996,6 +982,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
+    },
+    {
+      "id": "rss-84bb0216d5c4beec",
+      "category": "ai",
+      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+      "summary": "The new GT-S is more performance-focused than the Grand Touring.",
+      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-07T15:15:45Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 67
     },
     {
       "id": "rss-4020c0287527fd75",
@@ -1096,20 +1096,6 @@
       "importance_score": 67
     },
     {
-      "id": "rss-6ab11d09c2f4b9d6",
-      "category": "finance",
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-07T11:30:01Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 67
-    },
-    {
       "id": "rss-2b00370c3357b0e9",
       "category": "finance",
       "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
@@ -1178,6 +1164,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 67
+    },
+    {
+      "id": "rss-6ab11d09c2f4b9d6",
+      "category": "finance",
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-07T11:30:01Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 66
     },
     {
       "id": "rss-e138a94a14f5a922",
