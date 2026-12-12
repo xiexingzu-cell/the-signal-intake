@@ -1,8 +1,64 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-12T11:16:36.500814Z",
+  "generated_at": "2026-12-12T11:48:19.548591Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-896a178419f20f3c",
+      "category": "world",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-12T11:33:13Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-04f61fcd5cc8ff60",
+      "category": "world",
+      "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+      "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič th…",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-12T11:27:40Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/5c7831a0e74cefffaf3b3bcf59fed89a518afa83/609_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=a6d1d51c7e634dc020788fc814e26469",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-324c403773b102aa",
+      "category": "world",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-12T11:25:39Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-2c9b9f379fe36a68",
+      "category": "world",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been th…",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-12T11:22:22Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
     {
       "id": "rss-d3d12ce9908fa365",
       "category": "finance",
@@ -27,20 +83,6 @@
       "source_id": "guardian_world",
       "published_at": "2026-12-12T11:00:37Z",
       "image_candidate": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=8692b9db988ce313a5d19cb801b565c2",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-04f61fcd5cc8ff60",
-      "category": "world",
-      "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-      "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says Hundreds of people have been injured in a powerful blast at an explosives factory in Serbia, with authorities confirming f…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-12T11:00:19Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/40a90be94d466c4c19149b083bc2440b0cc143a9/310_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=7803dd40d25a02a8c8cf5e4241934927",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -144,18 +186,32 @@
       "importance_score": 72
     },
     {
-      "id": "rss-3dc512f6ed40f902",
+      "id": "rss-56b48f19b996e353",
       "category": "world",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-12T07:42:08Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+      "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+      "summary": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-12T11:21:42Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
+    },
+    {
+      "id": "rss-487e842c337fe1ee",
+      "category": "world",
+      "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+      "summary": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-12T11:03:56Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
     },
     {
       "id": "rss-4585ec5ff7b7e238",
@@ -328,8 +384,8 @@
     {
       "id": "rss-c1ea5c0fbd8df240",
       "category": "world",
-      "title": "Serbia live: Blasts tear through Baric explosives factory, killing several",
-      "summary": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
+      "title": "Serbia live: Blasts tear through explosives factory, several killed",
+      "summary": "Emergency services race to treat the wounded as residents evacuate the town near Belgrade.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
@@ -354,29 +410,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-c5711e7e5c864aec",
+      "id": "rss-3dc512f6ed40f902",
       "category": "world",
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-12T07:47:21Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-9432f5c9640bc46f",
-      "category": "world",
-      "title": "Hezbollah supporters close Beirut roads overnight before planned march",
-      "summary": "Standoff with the Lebanese government continues as protesters clash with security forces.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-12T07:21:53Z",
-      "image_candidate": null,
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-12T07:42:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -405,20 +447,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-12T07:05:38Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c88/live/4f7eb890-f5fa-11f1-be2f-bd5c85e46cfc.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-7e4675dfbfef919f",
-      "category": "world",
-      "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
-      "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners,…",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-12T07:00:30Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/11558bedf2dca92292680360dea92b7afeb3621e/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=162b0b92dd06b6b6a72ae3b30823c288",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -494,18 +522,32 @@
       "importance_score": 71
     },
     {
-      "id": "rss-5761f67db3bd37f6",
+      "id": "rss-c5711e7e5c864aec",
       "category": "world",
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-12T03:26:49Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-12T07:47:21Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 70
+    },
+    {
+      "id": "rss-9432f5c9640bc46f",
+      "category": "world",
+      "title": "Hezbollah supporters close Beirut roads overnight before planned march",
+      "summary": "Standoff with the Lebanese government continues as protesters clash with security forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-12T07:21:53Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
     },
     {
       "id": "rss-ca9c087c35fe5879",
@@ -600,48 +642,6 @@
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
       "published_at": "2026-12-12T06:39:01Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-e25e17bd5b277d59",
-      "category": "world",
-      "title": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-      "summary": "Nearly nine years after fleeing to Belgium, the ex-Catalan president comes home as his party loses leverage in Madrid.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-12T06:34:14Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-d0197b8b7ee0ad4a",
-      "category": "world",
-      "title": "Muslim leaders respond to Milwaukee shooting",
-      "summary": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-12T05:23:26Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-2b193dfe23a4bf32",
-      "category": "world",
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "summary": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-12T04:48:51Z",
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -841,7 +841,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 67
     },
     {
       "id": "rss-e53438d493bd09b0",
@@ -855,7 +855,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 67
     },
     {
       "id": "rss-f0026e261d542c88",
@@ -1166,20 +1166,6 @@
       "importance_score": 65
     },
     {
-      "id": "rss-614cdcfa2c6d4773",
-      "category": "ai",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-11T07:41:20Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
-    },
-    {
       "id": "rss-21319fd9f28c925f",
       "category": "finance",
       "title": "What GWR renationalisation means for passengers",
@@ -1206,6 +1192,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 65
+    },
+    {
+      "id": "rss-614cdcfa2c6d4773",
+      "category": "ai",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-11T07:41:20Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 64
     },
     {
       "id": "rss-9b2c675b0fd64928",
@@ -1390,18 +1390,18 @@
       "importance_score": 62
     },
     {
-      "id": "rss-dcf1a7d20372b5b7",
+      "id": "rss-a449ac23bfc9423b",
       "category": "finance",
-      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-10T15:32:07Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82ec/live/96afb460-f4a3-11f1-8195-9b194497d3ab.jpg",
+      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+      "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-10T18:05:25Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 61
     }
   ]
 }
