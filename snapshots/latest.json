@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-13T09:11:58.218952Z",
+  "generated_at": "2026-12-13T09:34:45.327748Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -144,18 +144,46 @@
       "importance_score": 72
     },
     {
-      "id": "rss-524ff77d0b2f2ea5",
+      "id": "rss-ccb08a45f8f3a238",
       "category": "world",
-      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-      "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little…",
-      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-13T05:28:50Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=d9dfd57543d4578bd71fe733979f6c99",
+      "title": "Photos: Drought and war leave Darfur struggling for survival",
+      "summary": "In western region of Sudan, millions of people are forced into camps to escape hunger and relentless violence.",
+      "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-13T09:22:37Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
+    },
+    {
+      "id": "rss-e83bbf16a209bd6c",
+      "category": "world",
+      "title": "Teen female driver targeting Formula 1 history",
+      "summary": "The road to F1 starts in junior racing series, that’s where a new generation of women racers look to breakthrough.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-13T09:14:02Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-29d9f846b1b2865b",
+      "category": "world",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "source": "NPR World",
+      "source_id": "npr_world",
+      "published_at": "2026-12-13T09:07:25Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
     },
     {
       "id": "rss-117791d6b17daaa7",
@@ -326,15 +354,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-480ba2b42acb04da",
+      "id": "rss-524ff77d0b2f2ea5",
       "category": "world",
-      "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
-      "summary": "Protesters in Italy are demanding PM Giorgia Meloni’s government resign over high cost of living and stagnant wages.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-13T05:32:43Z",
-      "image_candidate": null,
+      "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+      "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little…",
+      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-13T05:28:50Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ef22a088e9a8a8362e19aceefcdb649bd9ff7adf/3_0_2259_1808/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=d9dfd57543d4578bd71fe733979f6c99",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -410,32 +438,18 @@
       "importance_score": 71
     },
     {
-      "id": "rss-92367cd45d189f12",
-      "category": "finance",
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-13T01:30:35Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-1109c73c5d27f66e",
+      "id": "rss-480ba2b42acb04da",
       "category": "world",
-      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-      "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping th…",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-13T01:18:17Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
+      "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
+      "summary": "Protesters in Italy are demanding PM Giorgia Meloni’s government resign over high cost of living and stagnant wages.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-13T05:32:43Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 70
     },
     {
       "id": "rss-9807f058f053f7ad",
@@ -550,15 +564,29 @@
       "importance_score": 70
     },
     {
-      "id": "rss-c02835b42fff343e",
+      "id": "rss-92367cd45d189f12",
+      "category": "finance",
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-13T01:30:35Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-1109c73c5d27f66e",
       "category": "world",
-      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-      "summary": "A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-13T01:18:16Z",
-      "image_candidate": null,
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping th…",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-13T01:18:17Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
@@ -606,34 +634,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-9bb4a1b175f0fe91",
-      "category": "world",
-      "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
-      "summary": "Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’ On Friday morning, hours before a 19-year-old garbed in Nazi regalia sprayed gunfire outside a Milwaukee mosque, t…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-13T00:16:43Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/cc942940064bc514fa494969cd9926cc28d7069d/380_0_4327_3462/master/4327.jpg?width=140&quality=85&auto=format&fit=max&s=b6f3b77c5fb9508532e43cf98d18a6dc",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-19bc150115308551",
-      "category": "world",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-13T00:13:23Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-448c1ad557ea839c",
       "category": "ai",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -673,7 +673,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 67
     },
     {
       "id": "rss-679dbc61c217699f",
@@ -699,20 +699,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-12T11:14:55Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 67
-    },
-    {
-      "id": "rss-24408815bed2dfea",
-      "category": "finance",
-      "title": "Free kids' Christmas events at 'challenging time'",
-      "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-12T09:17:46Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/c70a0690-f55e-11f1-a67a-55122d942ca0.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 67
@@ -769,6 +755,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-12T11:00:57Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 66
+    },
+    {
+      "id": "rss-24408815bed2dfea",
+      "category": "finance",
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-12T09:17:46Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/c70a0690-f55e-11f1-a67a-55122d942ca0.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 66
@@ -939,7 +939,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 62
     },
     {
       "id": "rss-a2eb26cd40fb67a7",
@@ -1208,20 +1208,6 @@
       "importance_score": 61
     },
     {
-      "id": "rss-4d90c5641de0eab4",
-      "category": "ai",
-      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-11T13:34:23Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_port_brownsville-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 61
-    },
-    {
       "id": "rss-b3a33af49f63f0d0",
       "category": "finance",
       "title": "We are championing 'overlooked' independent businesses",
@@ -1290,6 +1276,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 61
+    },
+    {
+      "id": "rss-4d90c5641de0eab4",
+      "category": "ai",
+      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-11T13:34:23Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_port_brownsville-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 60
     },
     {
       "id": "rss-745ab315a25f2319",
@@ -1387,7 +1387,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
+      "importance_score": 58
     },
     {
       "id": "rss-011107cbb7b9664c",
