@@ -42,15 +42,15 @@
   "total_accepted": 261,
   "selected": 100,
   "category_counts": {
-    "world": 15,
     "finance": 30,
+    "world": 15,
     "ai": 30,
     "quant": 25
   },
-  "period_start": "2026-12-14T01:50:51.423007+00:00",
-  "period_end": "2026-12-17T01:50:51.423007+00:00",
+  "period_start": "2026-12-14T02:14:11.534481+00:00",
+  "period_end": "2026-12-17T02:14:11.534481+00:00",
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-17T01:50:51.423007Z",
+  "generated_at": "2026-12-17T02:14:11.534481Z",
   "snapshot_entries": 100,
   "preview_only": true
 }
