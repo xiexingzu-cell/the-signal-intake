@@ -1,217 +1,819 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-20T00:47:06.724883Z",
+  "generated_at": "2026-12-21T00:33:18.074363Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-fd8075ce181970da",
+      "category": "world",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-21T00:19:42Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-d457871117ff1257",
+      "category": "world",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will fa…",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-21T00:09:06Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/7ce6bed6a28b6d2bb136fd69fe1bb22058d02830/668_0_3332_2666/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=6baace4542e52ef290614bd7498f6d14",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-793619feb423223a",
+      "category": "world",
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+      "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking into a Christmas pudding was a…",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-21T00:01:19Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/c23387a2bb3946850840f63815be1f3f0a34ff5a/315_4015_4905_3922/master/4905.jpg?width=140&quality=85&auto=format&fit=max&s=012fe8299f882a802b4325b2aef9b9e5",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-e7d3ea81a3db082e",
+      "category": "world",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Thousands of protesters h…",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T23:32:03Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b08f5da605d1142998c5f46d8c95bb86",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-91e565871f884975",
+      "category": "world",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T23:07:02Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-c6dcc552771270a9",
+      "category": "world",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-20T22:19:15Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-f5a6f34199e84295",
+      "category": "world",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-21T00:10:26Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-055273d91af1fb58",
+      "category": "world",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-661fa235ba353a48",
+      "category": "world",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T23:46:22Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-b586fbdb2e5ea912",
+      "category": "world",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T23:32:15Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-bd61db47c9ad4a9e",
+      "category": "world",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T23:31:06Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-b72127dad92f375f",
+      "category": "world",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T22:28:58Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-9f592a7512e8a200",
+      "category": "world",
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "source": "NPR World",
+      "source_id": "npr_world",
+      "published_at": "2026-12-20T22:28:46Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-3c8ab643b440952f",
+      "category": "ai",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-20T21:48:42Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-d2f5f577174f2e81",
+      "category": "world",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T21:16:55Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-4792c1bb8f4a321a",
+      "category": "ai",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-20T21:05:06Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-34b57b4673cfba8d",
+      "category": "world",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:47:08Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-abdd668e2933c421",
+      "category": "world",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:40:02Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-49f3d1672da58f59",
+      "category": "world",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to wor…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T20:29:16Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/438cc3f58d4abad0b61cc91622c10dceae00ac55/0_0_1440_1152/master/1440.jpg?width=140&quality=85&auto=format&fit=max&s=a27f46344d6d9394069b160b3bd31892",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-0174c83f91527ba5",
+      "category": "world",
+      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T19:52:11Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/257_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=3f090bac372941636c810ffbeb27a46d",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-184051e38767a84a",
+      "category": "world",
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has…",
+      "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T19:24:32Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/335571effe043b851ee7d6ca47aea83283876be8/71_0_2859_2287/master/2859.jpg?width=140&quality=85&auto=format&fit=max&s=9caeda3ed080f2998ab1621444dce922",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-35df71871b944c8d",
+      "category": "world",
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so…",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T19:09:32Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/c2c09a9afa586e194921595ec42c51258026009b/0_804_1575_1260/master/1575.jpg?width=140&quality=85&auto=format&fit=max&s=69a3f54336a6a1852dad70a0c9b715fc",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
     {
       "id": "rss-7982955d9ae659f5",
       "category": "world",
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affai…",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home a…",
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-20T00:29:45Z",
+      "published_at": "2026-12-20T19:07:28Z",
       "image_candidate": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-99d48993b037e6ce",
+      "id": "rss-641392582f183599",
       "category": "world",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Som…",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+      "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lord…",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-19T23:43:01Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
+      "published_at": "2026-12-20T18:13:58Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/2f9afabfcc4ca9f7d809a89a1f8060f4b5520eaf/1606_1545_4949_3959/master/4949.jpg?width=140&quality=85&auto=format&fit=max&s=d96c0f9e1402cdece9ff59d23dd349f1",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-7f215e8425b62f21",
+      "id": "rss-399748b67a3cac3a",
       "category": "world",
-      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 202…",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T23:39:51Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-20T17:57:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-8197978796a94315",
+      "id": "rss-93c624f5ac2bb1a2",
       "category": "world",
-      "title": "King Charles to give Christmas message from Highgrove home for first time",
-      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Ch…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+      "summary": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Kylie Minogue has said she is not expecting another Christmas No 1 hit after recording a charity c…",
+      "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-19T23:16:17Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f",
+      "published_at": "2026-12-20T17:27:50Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/b2baee4ff5ddc5986ea8a046caa4e69e99c9886b/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=98588f0a3ae5afbae7f69c461fb29872",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-7e44e21b0b9cd41d",
+      "id": "rss-b5389eb1c2321d5f",
       "category": "world",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+      "summary": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal shooting of a college student…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2026-12-19T22:47:05Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=2669cc66ce74f0c810fcbe99fa8ae67e",
+      "published_at": "2026-12-20T17:23:26Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/2489cdc60a8c762b8a22bb6aba57825948394383/0_0_841_672/master/841.jpg?width=140&quality=85&auto=format&fit=max&s=a1f35edf96d2cdf8217f78e8b9ae51e9",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-5a67859e8aca3bd9",
+      "id": "rss-231f0c25082d2626",
       "category": "world",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests b…",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T22:46:48Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=1c05f4d06f14a3295e9a4f956b87d053",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-20T17:12:28Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-b0f31f9c3088f77f",
+      "id": "rss-907216df8a4b79fa",
       "category": "world",
-      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Ph…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T22:38:37Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=140&quality=85&auto=format&fit=max&s=f40160651f29251ea44f0eefae15edfd",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:19:08Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 70
+    },
+    {
+      "id": "rss-b76f78875fb7be5f",
+      "category": "world",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:01:23Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-e346bec6df43ebe1",
+      "category": "world",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T19:32:57Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-77be7e047abba678",
+      "category": "world",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "summary": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle · World",
+      "source_id": "dw_world",
+      "published_at": "2026-12-20T19:05:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-16014884ba100050",
+      "category": "world",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle · World",
+      "source_id": "dw_world",
+      "published_at": "2026-12-20T19:04:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-3d2a859e50d0d77b",
+      "category": "world",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T18:37:44Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-7e8f5a6b65e8e2b0",
+      "category": "world",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T18:33:17Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-d86454356cebf984",
+      "category": "world",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T18:25:29Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-d2a0b92dbc87e1ba",
+      "category": "world",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T18:09:55Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-d6244f76ecc787d2",
+      "category": "world",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T17:55:17Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-994f195cd1063c04",
+      "category": "world",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T17:46:07Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-3d14128a2e0a62d6",
+      "category": "world",
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T17:39:17Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-3856b089fcb2acaa",
+      "category": "ai",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-20T17:26:34Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-3497e9eb4f226bf6",
+      "category": "world",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T16:46:28Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-6d67e76ec5a98b88",
+      "category": "world",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T16:39:47Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-89a53e119fa4c38c",
+      "category": "world",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-20T16:23:27Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-2fe98a4e7e338022",
+      "category": "world",
+      "title": "Trump claims US report on election fraud and foreign interference submitted",
+      "summary": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been su…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T16:10:12Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=e6481b6905316b81d2d883ca95df7dab",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-e0459914fad7c13c",
+      "category": "world",
+      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers…",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T15:52:00Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-b5c039c84769d7b2",
+      "category": "world",
+      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+      "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Dem…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T15:33:41Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ae87f818da29a665d278719d9c62c459fc0a1b0a/608_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=6f22ebff731ec882c81a5acbe74242ea",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-f4efc6327d3401e2",
+      "category": "world",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-20T15:29:13Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-c531a92e2f3325a6",
+      "category": "finance",
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of sl…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-20T14:00:07Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-e31198c1f048eeac",
+      "category": "ai",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-20T16:10:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-de8a3cb84b84a4d5",
+      "category": "finance",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-20T13:08:38Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-b978218603d2a4ec",
+      "category": "finance",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-20T13:07:37Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-5b5a5588474b5687",
+      "category": "finance",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-20T13:07:07Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-abe1efc0d9f714b4",
+      "category": "finance",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-20T09:37:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-c50df3ec948c9e90",
+      "category": "ai",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-20T12:05:36Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
+      "id": "rss-f80bc866084ff235",
+      "category": "finance",
+      "title": "BBQ was used to heat home, fire service says",
+      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-20T07:40:58Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b243/live/18ad6840-fb02-11f1-a65e-c357c97eeb8b.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
+      "id": "rss-e9c6f19d43f3c999",
+      "category": "finance",
+      "title": "The food banks relieving Christmas anxiety",
+      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-20T06:47:12Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
     },
     {
       "id": "rss-bc50a72f23ca1c14",
-      "category": "ai",
+      "category": "finance",
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Technology",
-      "source_id": "bbc_technology",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
       "published_at": "2026-12-20T00:40:33Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-1be756e5ec764157",
-      "category": "world",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T00:05:33Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-ee17b3b0c9c8f52c",
-      "category": "world",
-      "title": "Anti-govt protests erupt in Israel",
-      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T00:04:24Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-4f2dcfa93f2a5c20",
-      "category": "world",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T00:00:26Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-4c6bc7b21c6a8243",
-      "category": "world",
-      "title": "Why has Nigeria’s national power grid crashed again?",
-      "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T23:48:26Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-319e0f63081e49d8",
-      "category": "world",
-      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T23:46:30Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-d081f53060d26ce2",
-      "category": "world",
-      "title": "Iran claims the US is arming dissidents. Is it true?",
-      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T23:44:32Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-709e04de5aa670e5",
-      "category": "world",
-      "title": "UN set for caretaker leader: Here’s what we know",
-      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T23:11:19Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 67
     },
     {
       "id": "rss-4e3d67c685016ee3",
@@ -225,63 +827,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-c7a5ace93166dfea",
-      "category": "world",
-      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-      "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-      "source": "NPR World",
-      "source_id": "npr_world",
-      "published_at": "2026-12-19T22:27:10Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-e2cf3cdf1a74fec9",
-      "category": "world",
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T22:11:36Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-6654d2e12bc6ef85",
-      "category": "world",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T22:00:39Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-d3a1d58249f95884",
-      "category": "world",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T21:53:46Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 65
     },
     {
       "id": "rss-0c3f8b3731467d2c",
@@ -295,231 +841,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-8799887db440f182",
-      "category": "world",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T21:10:29Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-c6acee3841259f19",
-      "category": "world",
-      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T20:56:48Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-c2490b29f95477e5",
-      "category": "world",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T20:52:16Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-231f0c25082d2626",
-      "category": "world",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-19T20:38:17Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-0fa05cae3c129e91",
-      "category": "world",
-      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop im…",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T20:11:49Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-64a8b4cce722925f",
-      "category": "world",
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass…",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T19:19:10Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-863b5ae581e82e8f",
-      "category": "world",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-19T19:12:38Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-2e74b245d747babd",
-      "category": "world",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-19T19:07:20Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-ecbf520ce86f916e",
-      "category": "world",
-      "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-      "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T19:06:48Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/d22190e6b42d6a2b4643fc66905eac019100c636/66_260_4825_3860/master/4825.jpg?width=140&quality=85&auto=format&fit=max&s=0a134d174f9944673a277e922b053dfc",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-2b00a6324020785d",
-      "category": "world",
-      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-      "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the convict…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T18:33:53Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/b9ce568f4e05239d6436c28dee28fc2d5e519632/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=497296a2edf0e58d2df675981b14a611",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-d296f123f311f698",
-      "category": "world",
-      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier…",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T18:33:48Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=140&quality=85&auto=format&fit=max&s=ff46933fec483c516366f87eb4096883",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-812b19e6255fe14e",
-      "category": "world",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy…",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T18:33:08Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-d4d299a5fe2315f5",
-      "category": "world",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-19T17:22:40Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-86881e31d79885fe",
-      "category": "world",
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to…",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T17:00:41Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-f685928ae7161305",
-      "category": "world",
-      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-      "summary": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fr…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-19T16:50:19Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/6e4f71c0bda1446120133789489cf7e6d13cc920/146_0_2007_1606/master/2007.jpg?width=140&quality=85&auto=format&fit=max&s=7c1ea11919eec3984548a690d63f5938",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-e0eb2649b5cd394c",
-      "category": "world",
-      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-      "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle · World",
-      "source_id": "dw_world",
-      "published_at": "2026-12-19T20:47:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 65
     },
     {
       "id": "rss-eea2e5520836a5ec",
@@ -533,21 +855,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-2961093ee6befefc",
-      "category": "world",
-      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-      "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T20:24:59Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 65
     },
     {
       "id": "rss-dee0a60b25195ed2",
@@ -561,77 +869,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-ebbd9f84d90dd5e3",
-      "category": "world",
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T20:02:06Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-fdc0249930803cdb",
-      "category": "world",
-      "title": "Spotify Wrapped: How much does it know about you?",
-      "summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T20:00:48Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-61dafef89993a3bf",
-      "category": "world",
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T19:53:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-8a742d6051e15ebb",
-      "category": "world",
-      "title": "Why does London say Wallahi?",
-      "summary": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T19:52:46Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-4ce9a4b23af523ca",
-      "category": "world",
-      "title": "Why Nigeria’s battleground state is split ahead of January elections",
-      "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-19T19:33:09Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 64
     },
     {
       "id": "rss-259289d4b0abe011",
@@ -645,7 +883,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=892aa38dfb8a51e55645cdf555be932d",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 63
     },
     {
       "id": "rss-aa4d445923e98662",
@@ -659,7 +897,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 63
     },
     {
       "id": "rss-24956d640872dca6",
@@ -673,7 +911,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 62
     },
     {
       "id": "rss-87861f3bfd83e672",
@@ -687,7 +925,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5389/live/4a1d17b0-f970-11f1-bfa6-13e94cc62d08.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 62
     },
     {
       "id": "rss-730bb5eb60bdd5fa",
@@ -701,7 +939,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54bc/live/7de02660-f875-11f1-8602-43a0ec90194e.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 62
     },
     {
       "id": "rss-cc38bf95f3a7e882",
@@ -715,7 +953,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84c/live/1564c240-fa18-11f1-b462-6bbda1ac84cb.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
+      "importance_score": 62
     },
     {
       "id": "rss-bae3f6c690142d01",
@@ -729,21 +967,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 66
-    },
-    {
-      "id": "rss-3fc0749a122bb737",
-      "category": "finance",
-      "title": "Gas bills to rise by £237 a year from January",
-      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T21:26:25Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/308c/live/c9609a80-fb21-11f1-bded-df1e127ae3b6.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 66
+      "importance_score": 60
     },
     {
       "id": "rss-d28fc1877bc1c49f",
@@ -757,7 +981,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-5a4aabd9d1c060c3",
@@ -771,7 +995,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-a24cd2b82a0086e6",
@@ -785,7 +1009,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-5600f3c41c060f45",
@@ -799,7 +1023,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-fe4cbae8cf994029",
@@ -813,7 +1037,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-2e4fa935b2851ec2",
@@ -827,7 +1051,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-712927d025db74dd",
@@ -841,7 +1065,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-f7a0e2eee2b39cf8",
@@ -855,7 +1079,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-74bd76d907156f1c",
@@ -869,7 +1093,7 @@
       "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 59
     },
     {
       "id": "rss-a61e93944664ea59",
@@ -883,7 +1107,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-8938ba185c47231c",
@@ -897,7 +1121,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-ace164b97ed47beb",
@@ -911,7 +1135,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-7006916e2d14286c",
@@ -925,7 +1149,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-805e1c5c287dd9dc",
@@ -939,7 +1163,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-0b36b43c7ba8af46",
@@ -953,7 +1177,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-1afaa5f070ef643b",
@@ -967,7 +1191,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-fac4abea06e12d06",
@@ -981,7 +1205,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-6ccbd78e87bbc27d",
@@ -995,21 +1219,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
-    },
-    {
-      "id": "rss-e53cf84bf1adf7cd",
-      "category": "finance",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T16:25:48Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
+      "importance_score": 58
     },
     {
       "id": "rss-079f19b76519cc9c",
@@ -1023,7 +1233,21 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 58
+    },
+    {
+      "id": "rss-e53cf84bf1adf7cd",
+      "category": "finance",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-18T16:25:48Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 58
     },
     {
       "id": "rss-89e5ed66400dbe23",
@@ -1037,7 +1261,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 57
     },
     {
       "id": "rss-2076b03b15dd81f9",
@@ -1051,63 +1275,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
-      "id": "rss-a06b89879a69ae47",
-      "category": "ai",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "summary": "Is one-handed use obsolete?",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-18T15:47:52Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
-      "id": "rss-de8a3cb84b84a4d5",
-      "category": "finance",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-18T15:21:21Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
-      "id": "rss-08639beefc81235c",
-      "category": "ai",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Technology",
-      "source_id": "bbc_technology",
-      "published_at": "2026-12-18T15:20:54Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
-      "id": "rss-b978218603d2a4ec",
-      "category": "finance",
-      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-18T13:22:57Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 57
     },
     {
       "id": "rss-16b8e88af6ccf38c",
@@ -1121,7 +1289,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 57
     },
     {
       "id": "rss-32cbc962f1105237",
@@ -1135,7 +1303,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/8b056e0da6d89cd780ac9ca0e63a3191ef09a005/100_508_2667_2132/master/2667.jpg?width=140&quality=85&auto=format&fit=max&s=e5f8604162393f6269968d8b2d2ff8ca",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 57
     },
     {
       "id": "rss-f25a8e18e1c96522",
@@ -1149,21 +1317,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
-      "id": "rss-e297fc9192f6624c",
-      "category": "ai",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-18T12:00:01Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 57
     },
     {
       "id": "rss-b461306a3ddf3fd1",
@@ -1177,7 +1331,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 57
     },
     {
       "id": "rss-146deaf09a70d952",
@@ -1191,7 +1345,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 57
     },
     {
       "id": "rss-297fd962adf5d2ca",
@@ -1205,21 +1359,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/ebc86d5859fc83c15b2029761fe470f297179196/849_694_6810_5448/master/6810.jpg?width=140&quality=85&auto=format&fit=max&s=0eb9c191ad0a2a42801172ff7cb5b836",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
-    },
-    {
-      "id": "rss-7a8779ea8c0c15ab",
-      "category": "ai",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Technology",
-      "source_id": "bbc_technology",
-      "published_at": "2026-12-18T07:06:04Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 61
+      "importance_score": 57
     },
     {
       "id": "rss-868651828eac864b",
@@ -1233,7 +1373,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 61
+      "importance_score": 57
     },
     {
       "id": "rss-d86af8719cda215d",
@@ -1247,7 +1387,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/9433492dc35aeecbbbc9376480365500744936ec/132_0_3001_2400/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=9b6d6f53452b51bfb843c4b0767dc9a0",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 61
+      "importance_score": 57
     },
     {
       "id": "rss-2085cbf17af42fab",
@@ -1261,147 +1401,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-01e3cb4434992eb6",
-      "category": "finance",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T00:02:50Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-4d8bb0f52ba8242c",
-      "category": "finance",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T00:01:55Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-8b76c9ab02743720",
-      "category": "finance",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-17T23:22:33Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-03142171d9df0cbd",
-      "category": "finance",
-      "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
-      "summary": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-17T23:08:01Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/3afb89cdfa4b7a5387c91c21642e40dede179a97/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ce0e13a7834a71b8ef468cda5d9470ed",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-564842a5091a9dcd",
-      "category": "finance",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-17T20:47:12Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
-      "id": "rss-bfa39291013322db",
-      "category": "finance",
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-17T22:15:31Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
-      "id": "rss-1bf44f3855af86b5",
-      "category": "finance",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-17T21:13:23Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
-      "id": "rss-4aabe6b5cf891da8",
-      "category": "finance",
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-17T19:15:50Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
-      "id": "rss-e9749aee04ee96ff",
-      "category": "finance",
-      "title": "Christmas joy for Poundland workers after jobs are saved",
-      "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-      "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-17T18:35:47Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ed/live/15583e50-fa48-11f1-b462-6bbda1ac84cb.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
-      "id": "rss-c6116ec522483c0c",
-      "category": "finance",
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-17T17:26:57Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
+      "importance_score": 57
     }
   ]
 }
