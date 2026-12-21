@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-21T00:33:18.074363Z",
+  "generated_at": "2026-12-21T01:08:53.237299Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -86,6 +86,34 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
+    },
+    {
+      "id": "rss-27bd2b11615c067e",
+      "category": "world",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-21T00:51:23Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-2a81908e3111e192",
+      "category": "world",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-21T00:37:47Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
     },
     {
       "id": "rss-f5a6f34199e84295",
@@ -208,48 +236,6 @@
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
       "published_at": "2026-12-20T21:16:55Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-4792c1bb8f4a321a",
-      "category": "ai",
-      "title": "US Senate passes new chip export controls",
-      "summary": "The House could take up the bill on Monday.",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-20T21:05:06Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-34b57b4673cfba8d",
-      "category": "world",
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T20:47:08Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-abdd668e2933c421",
-      "category": "world",
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T20:40:02Z",
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -394,6 +380,48 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
+    },
+    {
+      "id": "rss-4792c1bb8f4a321a",
+      "category": "ai",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-20T21:05:06Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-34b57b4673cfba8d",
+      "category": "world",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:47:08Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-abdd668e2933c421",
+      "category": "world",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-20T20:40:02Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
     },
     {
       "id": "rss-907216df8a4b79fa",
@@ -578,34 +606,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-3497e9eb4f226bf6",
-      "category": "world",
-      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T16:46:28Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-6d67e76ec5a98b88",
-      "category": "world",
-      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-20T16:39:47Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-89a53e119fa4c38c",
       "category": "world",
       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
@@ -676,6 +676,20 @@
       "importance_score": 70
     },
     {
+      "id": "rss-6ce64278ddd02f00",
+      "category": "world",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second t…",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-20T15:28:15Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=140&quality=85&auto=format&fit=max&s=b75846d9becd9ffa8e04b41a3a57f517",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
       "id": "rss-c531a92e2f3325a6",
       "category": "finance",
       "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
@@ -704,6 +718,20 @@
       "importance_score": 69
     },
     {
+      "id": "rss-abe1efc0d9f714b4",
+      "category": "finance",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-20T09:37:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
       "id": "rss-de8a3cb84b84a4d5",
       "category": "finance",
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -715,7 +743,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-b978218603d2a4ec",
@@ -729,7 +757,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-5b5a5588474b5687",
@@ -743,21 +771,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
-    },
-    {
-      "id": "rss-abe1efc0d9f714b4",
-      "category": "finance",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-20T09:37:08Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-c50df3ec948c9e90",
@@ -813,7 +827,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 67
+      "importance_score": 66
     },
     {
       "id": "rss-4e3d67c685016ee3",
@@ -855,7 +869,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-dee0a60b25195ed2",
@@ -886,20 +900,6 @@
       "importance_score": 63
     },
     {
-      "id": "rss-aa4d445923e98662",
-      "category": "finance",
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-19T09:01:46Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
       "id": "rss-24956d640872dca6",
       "category": "ai",
       "title": "Trump aims to cement lax methane rules for oil and gas",
@@ -909,6 +909,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-19T12:15:32Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 62
+    },
+    {
+      "id": "rss-aa4d445923e98662",
+      "category": "finance",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-19T09:01:46Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 62
@@ -967,7 +981,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
+      "importance_score": 59
     },
     {
       "id": "rss-d28fc1877bc1c49f",
@@ -1040,6 +1054,20 @@
       "importance_score": 59
     },
     {
+      "id": "rss-74bd76d907156f1c",
+      "category": "ai",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT News AI",
+      "source_id": "mit_ai_overseas",
+      "published_at": "2026-12-18T16:00:00Z",
+      "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 59
+    },
+    {
       "id": "rss-2e4fa935b2851ec2",
       "category": "ai",
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -1051,7 +1079,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
+      "importance_score": 58
     },
     {
       "id": "rss-712927d025db74dd",
@@ -1065,7 +1093,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
+      "importance_score": 58
     },
     {
       "id": "rss-f7a0e2eee2b39cf8",
@@ -1079,21 +1107,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
-      "id": "rss-74bd76d907156f1c",
-      "category": "ai",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "source": "MIT News AI",
-      "source_id": "mit_ai_overseas",
-      "published_at": "2026-12-18T16:00:00Z",
-      "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
+      "importance_score": 58
     },
     {
       "id": "rss-a61e93944664ea59",
@@ -1194,6 +1208,20 @@
       "importance_score": 58
     },
     {
+      "id": "rss-e53cf84bf1adf7cd",
+      "category": "finance",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-18T16:25:48Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 58
+    },
+    {
       "id": "rss-fac4abea06e12d06",
       "category": "ai",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -1205,7 +1233,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
+      "importance_score": 57
     },
     {
       "id": "rss-6ccbd78e87bbc27d",
@@ -1219,7 +1247,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
+      "importance_score": 57
     },
     {
       "id": "rss-079f19b76519cc9c",
@@ -1233,21 +1261,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
-    },
-    {
-      "id": "rss-e53cf84bf1adf7cd",
-      "category": "finance",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T16:25:48Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
+      "importance_score": 57
     },
     {
       "id": "rss-89e5ed66400dbe23",
@@ -1385,20 +1399,6 @@
       "source_id": "guardian_us_business",
       "published_at": "2026-12-18T01:28:32Z",
       "image_candidate": "https://i.guim.co.uk/img/media/9433492dc35aeecbbbc9376480365500744936ec/132_0_3001_2400/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=9b6d6f53452b51bfb843c4b0767dc9a0",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 57
-    },
-    {
-      "id": "rss-2085cbf17af42fab",
-      "category": "finance",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-18T00:42:47Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 57
