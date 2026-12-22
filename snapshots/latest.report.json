@@ -51,10 +51,10 @@
     "ai": 30,
     "quant": 25
   },
-  "period_start": "2026-12-19T02:46:16.569174+00:00",
-  "period_end": "2026-12-22T02:46:16.569174+00:00",
+  "period_start": "2026-12-19T03:15:07.589956+00:00",
+  "period_end": "2026-12-22T03:15:07.589956+00:00",
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-22T02:46:16.569174Z",
+  "generated_at": "2026-12-22T03:15:07.589956Z",
   "snapshot_entries": 100,
   "preview_only": true
 }

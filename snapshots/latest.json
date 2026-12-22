@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-22T02:46:16.569174Z",
+  "generated_at": "2026-12-22T03:15:07.589956Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -11,8 +11,22 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Business",
       "source_id": "bbc_business",
-      "published_at": "2026-12-22T01:59:48Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-22T02:55:57Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-25362c1666c1db0c",
+      "category": "world",
+      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have…",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-22T02:35:45Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&quality=85&auto=format&fit=max&s=d47edcd6faafbe4a4011ff129515f3bc",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -88,46 +102,32 @@
       "importance_score": 72
     },
     {
-      "id": "rss-f211be909e473666",
+      "id": "rss-162eaef000724cfe",
       "category": "world",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-21T23:06:49Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "title": "SpaceX catches Starship booster, part one of double catch",
+      "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-22T02:33:04Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
-      "id": "rss-52c7378456034e47",
+      "id": "rss-5f113af7dd5704f6",
       "category": "world",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-21T23:02:47Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "title": "Eisenkot leaves for first meeting with President Trump",
+      "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-22T02:26:20Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-6907129f9106a043",
-      "category": "finance",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-21T22:46:57Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
       "id": "rss-efb4033a353ec777",
@@ -270,15 +270,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-0fed73e8bd238cf3",
-      "category": "world",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-21T22:44:35Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "id": "rss-6907129f9106a043",
+      "category": "finance",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-21T22:46:57Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -449,7 +449,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 69
     },
     {
       "id": "rss-ca91afae2c586c19",
@@ -463,21 +463,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-beaf8d95c4131e00",
-      "category": "finance",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change…",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-21T15:07:24Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 69
     },
     {
       "id": "rss-d750636f42c297e1",
@@ -606,15 +592,15 @@
       "importance_score": 69
     },
     {
-      "id": "rss-2284c5388eab7a5b",
-      "category": "ai",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-21T14:52:36Z",
-      "image_candidate": null,
+      "id": "rss-beaf8d95c4131e00",
+      "category": "finance",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change…",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-21T15:07:24Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 69
@@ -634,18 +620,18 @@
       "importance_score": 69
     },
     {
-      "id": "rss-e41a5631e8ee2b0c",
-      "category": "finance",
-      "title": "South East Water shareholders exploring possible sale",
-      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-21T10:50:14Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
+      "id": "rss-2284c5388eab7a5b",
+      "category": "ai",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-21T14:52:36Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-5d5b229ad01fe96a",
@@ -685,6 +671,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-21T12:00:51Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
+      "id": "rss-e41a5631e8ee2b0c",
+      "category": "finance",
+      "title": "South East Water shareholders exploring possible sale",
+      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-21T10:50:14Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -1331,7 +1331,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 61
     },
     {
       "id": "rss-bc50a72f23ca1c14",
