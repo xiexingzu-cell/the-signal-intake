@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-23T01:30:22.261998Z",
+  "generated_at": "2026-12-23T02:08:05.047831Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -214,34 +214,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-84e69a616f8ce4ad",
-      "category": "finance",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-22T21:37:36Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-c511a092aed534bd",
-      "category": "world",
-      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-      "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured ni…",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-22T21:33:45Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-bc00551f48e646dd",
       "category": "ai",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -254,6 +226,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
+    },
+    {
+      "id": "rss-719b775c1ca1febb",
+      "category": "world",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-23T01:20:45Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
     },
     {
       "id": "rss-ddbbdc7122db77e0",
@@ -293,6 +279,20 @@
       "source_id": "bbc_technology",
       "published_at": "2026-12-22T22:30:00Z",
       "image_candidate": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-84e69a616f8ce4ad",
+      "category": "finance",
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-22T21:37:36Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -343,7 +343,7 @@
       "id": "rss-5ba9d45ee51988b7",
       "category": "ai",
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch AI",
       "source_id": "techcrunch_ai",
@@ -419,20 +419,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-22T14:38:28Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-253530a76ce893de",
-      "category": "ai",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "source": "MIT News AI",
-      "source_id": "mit_ai_overseas",
-      "published_at": "2026-12-22T10:00:00Z",
-      "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
@@ -536,20 +522,6 @@
       "importance_score": 69
     },
     {
-      "id": "rss-fd11a2c641581e40",
-      "category": "ai",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-22T13:33:18Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
-    },
-    {
       "id": "rss-aba454d97079b6ef",
       "category": "finance",
       "title": "Gold poised for worst year since 2013 and first annual fall in four years",
@@ -618,6 +590,34 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 69
+    },
+    {
+      "id": "rss-253530a76ce893de",
+      "category": "ai",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "MIT News AI",
+      "source_id": "mit_ai_overseas",
+      "published_at": "2026-12-22T10:00:00Z",
+      "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
+      "id": "rss-fd11a2c641581e40",
+      "category": "ai",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-22T13:33:18Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
     },
     {
       "id": "rss-ead04f9e7173700d",
@@ -1082,6 +1082,20 @@
       "importance_score": 65
     },
     {
+      "id": "rss-c8068779d253e3f5",
+      "category": "finance",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-21T20:46:23Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 65
+    },
+    {
       "id": "rss-d6a857fefe9d04c7",
       "category": "ai",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -1093,7 +1107,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-3ecd191bae41a4bd",
@@ -1107,7 +1121,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-66b63f25964e89ff",
@@ -1121,7 +1135,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-94e30b55b412fe5a",
@@ -1135,21 +1149,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
-    },
-    {
-      "id": "rss-c8068779d253e3f5",
-      "category": "finance",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-21T20:46:23Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-32295bde6758c431",
@@ -1303,7 +1303,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 61
     },
     {
       "id": "rss-ac472107f578443e",
@@ -1317,7 +1317,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1749/live/53f31ec0-fd02-11f1-85ee-15987bddf0b9.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 61
     },
     {
       "id": "rss-af3ebdc7f40514c2",
@@ -1401,7 +1401,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
+      "importance_score": 57
     }
   ]
 }
