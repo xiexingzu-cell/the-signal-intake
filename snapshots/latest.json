@@ -1,8 +1,36 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-24T01:36:47.946549Z",
+  "generated_at": "2026-12-24T02:25:00.454593Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-4ff3c139b3ce2272",
+      "category": "world",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by c…",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-24T02:00:38Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&quality=85&auto=format&fit=max&s=ff5272e82085e24b6fdf49ddc094a4e0",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-abc6ce23d96df4b8",
+      "category": "world",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-24T01:46:12Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
     {
       "id": "rss-fb18b1c4141357f1",
       "category": "world",
@@ -88,20 +116,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-abc6ce23d96df4b8",
-      "category": "world",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-23T23:35:36Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-4f15e726888d972e",
       "category": "world",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
@@ -172,48 +186,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-057b7501c8f7c558",
-      "category": "world",
-      "title": "Ohio governor calls for sweeping changes to child protection services",
-      "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wedn…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-23T22:23:20Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/898bc927f72c6121b38d9f3bcbabdc3139f8dd7c/441_0_2213_1770/master/2213.jpg?width=140&quality=85&auto=format&fit=max&s=a176f19fc5bfa43a211b11b8ee8ea8a1",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-ead34a839cced4f7",
-      "category": "world",
-      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast A…",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-23T22:12:05Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=140&quality=85&auto=format&fit=max&s=89ce25385c3bcf8b9da559123c0d3379",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-3929b2f6cffc4fab",
-      "category": "world",
-      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-      "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potenti…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-23T21:46:48Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/d4591498818e032cc1f38953c9d4f8b2a09c443d/251_0_7562_6048/master/7562.jpg?width=140&quality=85&auto=format&fit=max&s=81f71a6db475b993cd5cf1d55ad444a7",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-3e7071d12e404287",
       "category": "world",
       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
@@ -222,6 +194,34 @@
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
       "published_at": "2026-12-24T01:12:41Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-ca17377847f72661",
+      "category": "world",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-24T00:40:39Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-5967221a8d40cc58",
+      "category": "world",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-24T00:30:20Z",
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -256,20 +256,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-e9de73f7f78de208",
-      "category": "ai",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-23T22:19:38Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-88635918003d7bd6",
       "category": "ai",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
@@ -282,6 +268,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
+    },
+    {
+      "id": "rss-e9de73f7f78de208",
+      "category": "ai",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-23T22:19:38Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
     },
     {
       "id": "rss-48aa3a61bb19605f",
@@ -340,20 +340,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-a7021bb8f8f2d65b",
-      "category": "ai",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-23T17:50:51Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-868dde8898a2e3f7",
       "category": "finance",
       "title": "Christmas hamper scheme marks 15th anniversary",
@@ -396,18 +382,18 @@
       "importance_score": 70
     },
     {
-      "id": "rss-61f564cd0a186d6c",
-      "category": "finance",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Ir…",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-23T14:22:17Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=140&quality=85&auto=format&fit=max&s=61a500e3df2db919ed5ed6795b5490e3",
+      "id": "rss-a7021bb8f8f2d65b",
+      "category": "ai",
+      "title": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-23T17:50:51Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 69
     },
     {
       "id": "rss-f3dfeb78785951eb",
@@ -508,15 +494,15 @@
       "importance_score": 69
     },
     {
-      "id": "rss-1af6a65735fd872c",
+      "id": "rss-61f564cd0a186d6c",
       "category": "finance",
-      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-23T13:51:38Z",
-      "image_candidate": null,
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Ir…",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-23T14:22:17Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=140&quality=85&auto=format&fit=max&s=61a500e3df2db919ed5ed6795b5490e3",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 69
@@ -578,18 +564,18 @@
       "importance_score": 69
     },
     {
-      "id": "rss-3a613b3d692e11f8",
+      "id": "rss-1af6a65735fd872c",
       "category": "finance",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-23T09:57:01Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-23T13:51:38Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-ad118dc142fcbe4d",
@@ -620,15 +606,15 @@
       "importance_score": 68
     },
     {
-      "id": "rss-c5eb7dafebd00928",
+      "id": "rss-3a613b3d692e11f8",
       "category": "finance",
-      "title": "Cost of living squeeze hitting foodbank donations",
-      "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Business",
       "source_id": "bbc_business",
-      "published_at": "2026-12-23T06:09:08Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg",
+      "published_at": "2026-12-23T09:57:01Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -984,6 +970,20 @@
       "importance_score": 68
     },
     {
+      "id": "rss-c5eb7dafebd00928",
+      "category": "finance",
+      "title": "Cost of living squeeze hitting foodbank donations",
+      "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-23T06:09:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 67
+    },
+    {
       "id": "rss-2be8b14d47b92e16",
       "category": "finance",
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -1007,20 +1007,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-23T00:01:37Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 66
-    },
-    {
-      "id": "rss-84e69a616f8ce4ad",
-      "category": "finance",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-22T21:37:36Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 66
@@ -1077,6 +1063,20 @@
       "source_id": "bbc_technology",
       "published_at": "2026-12-22T22:30:00Z",
       "image_candidate": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 65
+    },
+    {
+      "id": "rss-84e69a616f8ce4ad",
+      "category": "finance",
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-22T21:37:36Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 65
@@ -1208,20 +1208,6 @@
       "importance_score": 64
     },
     {
-      "id": "rss-253530a76ce893de",
-      "category": "ai",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "source": "MIT News AI",
-      "source_id": "mit_ai_overseas",
-      "published_at": "2026-12-22T10:00:00Z",
-      "image_candidate": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
-    },
-    {
       "id": "rss-efa63e8ccad9d747",
       "category": "ai",
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -1231,6 +1217,20 @@
       "source_id": "bbc_technology",
       "published_at": "2026-12-22T17:21:29Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 63
+    },
+    {
+      "id": "rss-71c683c4ef2f7c32",
+      "category": "ai",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-22T17:20:26Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 63
@@ -1303,7 +1303,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 62
     },
     {
       "id": "rss-ead04f9e7173700d",
@@ -1331,7 +1331,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8c9/live/573a5340-fdee-11f1-aeca-836e7cd560a6.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 62
+      "importance_score": 61
     },
     {
       "id": "rss-3415e5aec073b63a",
