@@ -1,6 +1,6 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-26T01:25:45.683499Z",
+  "generated_at": "2026-12-26T02:12:27.193725Z",
   "provider": "github_actions_rss",
   "entries": [
     {
@@ -11,7 +11,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · World",
       "source_id": "bbc_world",
-      "published_at": "2026-12-26T01:15:47Z",
+      "published_at": "2026-12-26T02:03:46Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -32,18 +32,32 @@
       "importance_score": 72
     },
     {
-      "id": "rss-c8248402922eebc8",
+      "id": "rss-37f86d80ef462b36",
       "category": "world",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides ac…",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-25T21:54:32Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-26T01:27:27Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
+    },
+    {
+      "id": "rss-ddf0d379b1042d92",
+      "category": "world",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-26T01:08:32Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
     },
     {
       "id": "rss-d6115f05d5671955",
@@ -186,15 +200,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-0374755536467892",
+      "id": "rss-c8248402922eebc8",
       "category": "world",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-25T21:58:09Z",
-      "image_candidate": null,
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides ac…",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-25T21:54:32Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -256,18 +270,18 @@
       "importance_score": 71
     },
     {
-      "id": "rss-3ab1f5d354de3fef",
+      "id": "rss-0374755536467892",
       "category": "world",
-      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-      "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet th…",
-      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-25T18:06:22Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=71a8e4a614c150a230d8ef13974658b4",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-25T21:58:09Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 70
     },
     {
       "id": "rss-2b55918c8f196210",
@@ -326,20 +340,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-60ae3ea58dd16a67",
-      "category": "world",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-25T19:45:43Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-6e48c1f1e40fa634",
       "category": "finance",
       "title": "China warns of global economic chaos over US chip law",
@@ -351,7 +351,7 @@
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 69
     },
     {
       "id": "rss-5342842e274e1eb2",
@@ -858,20 +858,6 @@
       "importance_score": 64
     },
     {
-      "id": "rss-f13ff7154f03fc61",
-      "category": "finance",
-      "title": "Giant airship company goes into administration",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-24T13:34:28Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
-    },
-    {
       "id": "rss-7d4a715e87ef99d0",
       "category": "ai",
       "title": "Why tech made us feel insane this year",
@@ -914,15 +900,15 @@
       "importance_score": 63
     },
     {
-      "id": "rss-5d63064905eecbc4",
+      "id": "rss-f13ff7154f03fc61",
       "category": "finance",
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "title": "Giant airship company goes into administration",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Business",
       "source_id": "bbc_business",
-      "published_at": "2026-12-24T10:01:04Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-24T13:34:28Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 63
@@ -965,6 +951,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-24T12:00:10Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 62
+    },
+    {
+      "id": "rss-5d63064905eecbc4",
+      "category": "finance",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-24T10:01:04Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 62
@@ -1110,34 +1110,6 @@
       "importance_score": 58
     },
     {
-      "id": "rss-1cc0345fc45a9f5e",
-      "category": "ai",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-23T18:12:10Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
-    },
-    {
-      "id": "rss-a7021bb8f8f2d65b",
-      "category": "ai",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-23T17:50:51Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
-    },
-    {
       "id": "rss-1c361bcaa3d0e84d",
       "category": "finance",
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -1178,6 +1150,34 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 58
+    },
+    {
+      "id": "rss-1cc0345fc45a9f5e",
+      "category": "ai",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-23T18:12:10Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 57
+    },
+    {
+      "id": "rss-a7021bb8f8f2d65b",
+      "category": "ai",
+      "title": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-23T17:50:51Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 57
     },
     {
       "id": "rss-f3dfeb78785951eb",
@@ -1278,20 +1278,6 @@
       "importance_score": 57
     },
     {
-      "id": "rss-1af6a65735fd872c",
-      "category": "finance",
-      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-23T13:51:38Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 57
-    },
-    {
       "id": "rss-8d23de423459bccf",
       "category": "finance",
       "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
@@ -1374,6 +1360,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 57
+    },
+    {
+      "id": "rss-1af6a65735fd872c",
+      "category": "finance",
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-23T13:51:38Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 56
     },
     {
       "id": "rss-ad118dc142fcbe4d",
