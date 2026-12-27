@@ -1,12 +1,12 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-27T00:57:50.210622Z",
+  "generated_at": "2026-12-27T01:22:15.598661Z",
   "provider": "github_actions_rss",
   "entries": [
     {
       "id": "rss-e986c20bd5d1efc5",
       "category": "world",
-      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · World",
@@ -326,20 +326,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-b99730e751c808aa",
-      "category": "world",
-      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-26T21:21:51Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-a0c3d31fea72fdaa",
       "category": "world",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -410,18 +396,18 @@
       "importance_score": 71
     },
     {
-      "id": "rss-898bbb4544b9be5b",
+      "id": "rss-b99730e751c808aa",
       "category": "world",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-26T17:10:46Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-26T21:21:51Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
+      "importance_score": 70
     },
     {
       "id": "rss-b4771dfe587c5503",
@@ -550,29 +536,15 @@
       "importance_score": 70
     },
     {
-      "id": "rss-195039d58c2c27f9",
+      "id": "rss-898bbb4544b9be5b",
       "category": "world",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "source": "NPR World",
-      "source_id": "npr_world",
-      "published_at": "2026-12-26T17:13:16Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
-      "id": "rss-a37ad356316c2b9c",
-      "category": "world",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-26T17:05:04Z",
-      "image_candidate": null,
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-26T17:10:46Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
@@ -760,6 +732,34 @@
       "importance_score": 70
     },
     {
+      "id": "rss-96d888f2413f3977",
+      "category": "world",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "summary": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its burea…",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-26T13:45:26Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=a1ace5de71a05b29e91910fa6e36a5e3",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 70
+    },
+    {
+      "id": "rss-195039d58c2c27f9",
+      "category": "world",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "source": "NPR World",
+      "source_id": "npr_world",
+      "published_at": "2026-12-26T17:13:16Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
+    },
+    {
       "id": "rss-5248b9c0a44a36e0",
       "category": "finance",
       "title": "If AI is so good, why is no one using it? | Eduardo Porter",
@@ -771,7 +771,7 @@
       "image_candidate": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
+      "importance_score": 69
     },
     {
       "id": "rss-af3ebdc7f40514c2",
@@ -1110,20 +1110,6 @@
       "importance_score": 57
     },
     {
-      "id": "rss-b674bae6cf693383",
-      "category": "ai",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-24T13:00:41Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 57
-    },
-    {
       "id": "rss-5d63064905eecbc4",
       "category": "finance",
       "title": "Chris Mason: How a chart about disposable income helps explain politics now",
@@ -1164,6 +1150,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 57
+    },
+    {
+      "id": "rss-b674bae6cf693383",
+      "category": "ai",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-24T13:00:41Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 56
     },
     {
       "id": "rss-d4103f1083f655b7",
