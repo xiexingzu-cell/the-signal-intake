@@ -1,8 +1,64 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-30T01:59:41.385641Z",
+  "generated_at": "2026-12-30T02:36:22.026422Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-86c2683b514381ac",
+      "category": "world",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-30T02:28:36Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-ca8471ef906928b7",
+      "category": "finance",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-30T02:07:18Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-0528056fec38607e",
+      "category": "world",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-30T02:07:07Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-8d33de1e93dd8e5d",
+      "category": "finance",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-30T01:40:10Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
     {
       "id": "rss-74acf5842a4d07f8",
       "category": "world",
@@ -27,20 +83,6 @@
       "source_id": "bbc_world",
       "published_at": "2026-12-30T01:21:28Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-ca8471ef906928b7",
-      "category": "finance",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-30T01:21:01Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -130,20 +172,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-86c2683b514381ac",
-      "category": "world",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-29T23:46:29Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-2052a17bee855a4a",
       "category": "world",
       "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
@@ -172,32 +200,18 @@
       "importance_score": 72
     },
     {
-      "id": "rss-bec81f185ab20152",
+      "id": "rss-bd60d650225b1c58",
       "category": "world",
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of…",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-29T22:09:49Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-30T02:19:40Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-aabe90a8dc036798",
-      "category": "world",
-      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-29T21:59:52Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
       "id": "rss-8b09ef8317524069",
@@ -382,15 +396,29 @@
       "importance_score": 71
     },
     {
-      "id": "rss-b47b6dbd95f2633f",
+      "id": "rss-bec81f185ab20152",
       "category": "world",
-      "title": "UN Condemns U.S. Strikes while Miami cheers",
-      "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "source": "NPR World",
-      "source_id": "npr_world",
-      "published_at": "2026-12-29T22:11:00Z",
-      "image_candidate": null,
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of…",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-29T22:09:49Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-aabe90a8dc036798",
+      "category": "world",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-29T21:59:52Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -508,34 +536,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-b34702655012ac91",
-      "category": "world",
-      "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-      "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids…",
-      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-29T18:57:39Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-27cd0e3481a06a20",
-      "category": "world",
-      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-      "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates Prominent conservative media personalities, many of whom have broken…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-29T18:55:49Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ca621967c7f979bffc0b6ad0846e363e",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-27fc28df53624caf",
       "category": "ai",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
@@ -578,20 +578,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-c72f9d0df8ea6cc2",
-      "category": "ai",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-29T18:10:01Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-696ad47df451b270",
       "category": "finance",
       "title": "Discount retailer Poundstretcher on brink of administration",
@@ -604,6 +590,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
+    },
+    {
+      "id": "rss-c72f9d0df8ea6cc2",
+      "category": "ai",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-29T18:10:01Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
     },
     {
       "id": "rss-21022bb6a336fa50",
@@ -645,7 +645,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
+      "importance_score": 68
     },
     {
       "id": "rss-37b7c787d55b20ed",
@@ -699,20 +699,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-29T07:10:17Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/764e/live/2dbc1170-ffa6-11f1-ac92-95e673322aa2.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
-    },
-    {
-      "id": "rss-1264cc3b9b873dcf",
-      "category": "finance",
-      "title": "Cost of living increases debt concerns",
-      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2026-12-29T06:28:44Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -1068,6 +1054,20 @@
       "importance_score": 68
     },
     {
+      "id": "rss-1264cc3b9b873dcf",
+      "category": "finance",
+      "title": "Cost of living increases debt concerns",
+      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2026-12-29T06:28:44Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 67
+    },
+    {
       "id": "rss-c6b098d3d3ffa203",
       "category": "ai",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -1093,7 +1093,7 @@
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 65
+      "importance_score": 64
     },
     {
       "id": "rss-018aafb49a16e42e",
@@ -1191,7 +1191,7 @@
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
+      "importance_score": 62
     },
     {
       "id": "rss-081c308b639abb5b",
@@ -1292,20 +1292,6 @@
       "importance_score": 59
     },
     {
-      "id": "rss-30bce7bad3c21c42",
-      "category": "ai",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-27T22:15:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 59
-    },
-    {
       "id": "rss-100d83b27df88300",
       "category": "finance",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -1318,6 +1304,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 59
+    },
+    {
+      "id": "rss-30bce7bad3c21c42",
+      "category": "ai",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-27T22:15:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 58
     },
     {
       "id": "rss-5677e413727ce4aa",

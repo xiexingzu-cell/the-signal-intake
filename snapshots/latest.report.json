@@ -4,8 +4,8 @@
   "missing_categories": [],
   "source_counts": {
     "bbc_business:feed_items": 49,
-    "bbc_business:accepted": 12,
-    "bbc_business:rejected": 36,
+    "bbc_business:accepted": 13,
+    "bbc_business:rejected": 35,
     "bbc_business:duplicate": 1,
     "bbc_technology:feed_items": 21,
     "bbc_technology:duplicate": 2,
@@ -40,18 +40,18 @@
     "mit_ai_overseas:feed_items": 50,
     "mit_ai_overseas:rejected": 50
   },
-  "total_accepted": 201,
+  "total_accepted": 202,
   "selected": 100,
   "category_counts": {
-    "world": 35,
-    "finance": 15,
+    "world": 34,
+    "finance": 16,
     "ai": 25,
     "quant": 25
   },
-  "period_start": "2026-12-27T01:59:41.385641+00:00",
-  "period_end": "2026-12-30T01:59:41.385641+00:00",
+  "period_start": "2026-12-27T02:36:22.026422+00:00",
+  "period_end": "2026-12-30T02:36:22.026422+00:00",
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-30T01:59:41.385641Z",
+  "generated_at": "2026-12-30T02:36:22.026422Z",
   "snapshot_entries": 100,
   "preview_only": true
 }
