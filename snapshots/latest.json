@@ -1,8 +1,36 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2026-12-31T01:47:46.632849Z",
+  "generated_at": "2026-12-31T02:27:50.713676Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-f07a8e33ca9e605f",
+      "category": "world",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2026-12-31T02:19:56Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-89776f88334c24e9",
+      "category": "world",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+      "summary": "Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths said…",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-31T02:08:58Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
     {
       "id": "rss-2439b1307edcd984",
       "category": "finance",
@@ -11,22 +39,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Business",
       "source_id": "bbc_business",
-      "published_at": "2026-12-31T01:38:59Z",
+      "published_at": "2026-12-31T01:52:39Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-f07a8e33ca9e605f",
-      "category": "world",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-31T01:34:18Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -214,20 +228,6 @@
       "importance_score": 72
     },
     {
-      "id": "rss-0b2c0024bf608d24",
-      "category": "world",
-      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
-      "summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route Federal legislation aimed at recognizing and preserving…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-30T22:11:39Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/05c60b7bcfe206870b3e56c7d3b7c635d217e96e/110_0_4859_3888/master/4859.jpg?width=140&quality=85&auto=format&fit=max&s=f9e0311b947248092c6280be609807eb",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
       "id": "rss-27720edc3054f3da",
       "category": "world",
       "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
@@ -258,12 +258,26 @@
     {
       "id": "rss-3e78540609f9ef01",
       "category": "world",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "summary": "This is a breaking news story.",
+      "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+      "summary": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
       "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
       "published_at": "2026-12-31T00:40:46Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 71
+    },
+    {
+      "id": "rss-fa380dfc86eebb86",
+      "category": "world",
+      "title": "California hit with record breaking storm, impacting millions",
+      "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2026-12-31T00:30:02Z",
       "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -340,20 +354,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-ae164a3160135280",
-      "category": "world",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-30T22:42:02Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-ca9e1e37bb67db11",
       "category": "finance",
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -363,20 +363,6 @@
       "source_id": "guardian_us_business",
       "published_at": "2026-12-30T21:20:02Z",
       "image_candidate": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
-      "id": "rss-6954fd3d6bc2cb6e",
-      "category": "finance",
-      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top c…",
-      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-30T17:57:32Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -410,15 +396,15 @@
       "importance_score": 70
     },
     {
-      "id": "rss-0ff38052c510a717",
-      "category": "ai",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Technology",
-      "source_id": "bbc_technology",
-      "published_at": "2026-12-30T18:02:06Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "id": "rss-6954fd3d6bc2cb6e",
+      "category": "finance",
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top c…",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-30T17:57:32Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
@@ -450,6 +436,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
+    },
+    {
+      "id": "rss-0ff38052c510a717",
+      "category": "ai",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Technology",
+      "source_id": "bbc_technology",
+      "published_at": "2026-12-30T18:02:06Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
     },
     {
       "id": "rss-7491145333cb9853",
@@ -928,20 +928,6 @@
       "importance_score": 66
     },
     {
-      "id": "rss-aabe90a8dc036798",
-      "category": "finance",
-      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month t…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-29T21:59:52Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 66
-    },
-    {
       "id": "rss-6786eb116754e9ca",
       "category": "ai",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -970,15 +956,15 @@
       "importance_score": 65
     },
     {
-      "id": "rss-3910e8e752376366",
+      "id": "rss-aabe90a8dc036798",
       "category": "finance",
-      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber…",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month t…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
       "source": "The Guardian · US Business",
       "source_id": "guardian_us_business",
-      "published_at": "2026-12-29T17:50:11Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+      "published_at": "2026-12-29T21:59:52Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 65
@@ -1026,15 +1012,15 @@
       "importance_score": 64
     },
     {
-      "id": "rss-c72f9d0df8ea6cc2",
-      "category": "ai",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-29T18:10:01Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "id": "rss-3910e8e752376366",
+      "category": "finance",
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber…",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-29T17:50:11Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 64
@@ -1052,6 +1038,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 64
+    },
+    {
+      "id": "rss-c72f9d0df8ea6cc2",
+      "category": "ai",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-29T18:10:01Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 63
     },
     {
       "id": "rss-21022bb6a336fa50",
@@ -1082,20 +1082,6 @@
       "importance_score": 63
     },
     {
-      "id": "rss-1ad45b002b5432ca",
-      "category": "finance",
-      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "source": "CNBC Business",
-      "source_id": "cnbc_finance",
-      "published_at": "2026-12-29T14:03:05Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
       "id": "rss-74304e48db94213f",
       "category": "finance",
       "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
@@ -1108,6 +1094,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 63
+    },
+    {
+      "id": "rss-1ad45b002b5432ca",
+      "category": "finance",
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "source": "CNBC Business",
+      "source_id": "cnbc_finance",
+      "published_at": "2026-12-29T14:03:05Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 62
     },
     {
       "id": "rss-37b7c787d55b20ed",
@@ -1306,20 +1306,6 @@
       "importance_score": 57
     },
     {
-      "id": "rss-341679192bd1b8eb",
-      "category": "ai",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-28T14:00:34Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 57
-    },
-    {
       "id": "rss-685e3d160f100d54",
       "category": "finance",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -1360,6 +1346,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 57
+    },
+    {
+      "id": "rss-341679192bd1b8eb",
+      "category": "ai",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-28T14:00:34Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 56
     },
     {
       "id": "rss-081c308b639abb5b",
