@@ -1,8 +1,22 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2027-01-01T01:57:52.269490Z",
+  "generated_at": "2027-01-01T02:38:05.291698Z",
   "provider": "github_actions_rss",
   "entries": [
+    {
+      "id": "rss-4636305e78834b1f",
+      "category": "world",
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being char…",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2027-01-01T02:11:14Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/9bcb24b49ace2ea1c952a2267cf604a418f7a571/536_561_4763_3812/master/4763.jpg?width=140&quality=85&auto=format&fit=max&s=20e3ae75ababbef16b5cde13f5624e89",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
     {
       "id": "rss-174385392d9621a8",
       "category": "world",
@@ -214,32 +228,18 @@
       "importance_score": 72
     },
     {
-      "id": "rss-0396ef659ed7780d",
+      "id": "rss-f947cb4054a2aec1",
       "category": "world",
-      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 6…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-      "source": "The Guardian · World",
-      "source_id": "guardian_world",
-      "published_at": "2026-12-31T22:14:26Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=140&quality=85&auto=format&fit=max&s=1182efd909534334d87cb65a11fe7f3b",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2027-01-01T02:18:25Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
-    },
-    {
-      "id": "rss-09cd5a3f829a0eda",
-      "category": "world",
-      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2026-12-31T22:01:34Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
       "id": "rss-c54d7acafd4e3fe4",
@@ -356,8 +356,8 @@
     {
       "id": "rss-29d8dd37c4977d3b",
       "category": "world",
-      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-      "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+      "summary": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
       "source": "Al Jazeera English · News",
       "source_id": "aljazeera_world",
@@ -396,15 +396,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-d97a23f2bc6ece04",
+      "id": "rss-0396ef659ed7780d",
       "category": "world",
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2026-12-31T22:27:48Z",
-      "image_candidate": null,
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 6…",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2026-12-31T22:14:26Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=140&quality=85&auto=format&fit=max&s=1182efd909534334d87cb65a11fe7f3b",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -452,20 +452,6 @@
       "importance_score": 70
     },
     {
-      "id": "rss-6d27551caca93306",
-      "category": "ai",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-31T18:30:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 70
-    },
-    {
       "id": "rss-ff1cccc66ffdeeb8",
       "category": "finance",
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -492,6 +478,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 70
+    },
+    {
+      "id": "rss-6d27551caca93306",
+      "category": "ai",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-31T18:30:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 69
     },
     {
       "id": "rss-a1dfd0cc104b248b",
@@ -536,20 +536,6 @@
       "importance_score": 69
     },
     {
-      "id": "rss-aab87a9478a559b3",
-      "category": "finance",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect th…",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-31T10:27:05Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
-    },
-    {
       "id": "rss-697064f7e36e1e37",
       "category": "ai",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -573,6 +559,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-31T12:00:03Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
+    },
+    {
+      "id": "rss-aab87a9478a559b3",
+      "category": "finance",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect th…",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-31T10:27:05Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -629,20 +629,6 @@
       "source_id": "bbc_business",
       "published_at": "2026-12-31T07:20:23Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
-    },
-    {
-      "id": "rss-a0922d12180f622c",
-      "category": "finance",
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an…",
-      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-31T06:00:43Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -998,6 +984,20 @@
       "importance_score": 68
     },
     {
+      "id": "rss-a0922d12180f622c",
+      "category": "finance",
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an…",
+      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-31T06:00:43Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 67
+    },
+    {
       "id": "rss-2439b1307edcd984",
       "category": "finance",
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -1068,20 +1068,6 @@
       "importance_score": 64
     },
     {
-      "id": "rss-0ff38052c510a717",
-      "category": "ai",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Technology",
-      "source_id": "bbc_technology",
-      "published_at": "2026-12-30T18:02:06Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
-    },
-    {
       "id": "rss-6954fd3d6bc2cb6e",
       "category": "finance",
       "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
@@ -1122,6 +1108,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 64
+    },
+    {
+      "id": "rss-0ff38052c510a717",
+      "category": "ai",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Technology",
+      "source_id": "bbc_technology",
+      "published_at": "2026-12-30T18:02:06Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 63
     },
     {
       "id": "rss-7491145333cb9853",
@@ -1236,20 +1236,6 @@
       "importance_score": 60
     },
     {
-      "id": "rss-aabe90a8dc036798",
-      "category": "finance",
-      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month t…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-29T21:59:52Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 60
-    },
-    {
       "id": "rss-6786eb116754e9ca",
       "category": "ai",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -1278,6 +1264,20 @@
       "importance_score": 59
     },
     {
+      "id": "rss-aabe90a8dc036798",
+      "category": "finance",
+      "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month t…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-29T21:59:52Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 59
+    },
+    {
       "id": "rss-27fc28df53624caf",
       "category": "ai",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
@@ -1292,11 +1292,11 @@
       "importance_score": 58
     },
     {
-      "id": "rss-ceda5e9044ee88ae",
+      "id": "rss-a21c293310493f3d",
       "category": "ai",
       "title": "Tech Life",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
       "source": "BBC News · Technology",
       "source_id": "bbc_technology",
       "published_at": "2026-12-29T20:30:00Z",
@@ -1320,20 +1320,6 @@
       "importance_score": 58
     },
     {
-      "id": "rss-c72f9d0df8ea6cc2",
-      "category": "ai",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2026-12-29T18:10:01Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 58
-    },
-    {
       "id": "rss-3910e8e752376366",
       "category": "finance",
       "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
@@ -1346,6 +1332,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 58
+    },
+    {
+      "id": "rss-c72f9d0df8ea6cc2",
+      "category": "ai",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2026-12-29T18:10:01Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 57
     },
     {
       "id": "rss-21022bb6a336fa50",
