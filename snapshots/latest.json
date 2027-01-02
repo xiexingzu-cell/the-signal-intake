@@ -1,18 +1,18 @@
 {
   "schema": "the-signal.remote.v1",
-  "generated_at": "2027-01-02T02:04:37.550086Z",
+  "generated_at": "2027-01-02T02:37:01.976147Z",
   "provider": "github_actions_rss",
   "entries": [
     {
-      "id": "rss-9763a877420db503",
+      "id": "rss-475c8d830b044a29",
       "category": "world",
-      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave war…",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "title": "Trump lashes out with fire and madness in Iran as his power grows weaker at home",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to…",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2027-01-02T01:52:09Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
+      "published_at": "2027-01-02T02:24:40Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -25,7 +25,7 @@
       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2027-01-02T01:40:08Z",
+      "published_at": "2027-01-02T02:19:19Z",
       "image_candidate": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
@@ -35,12 +35,26 @@
       "id": "rss-e537754688db1c0e",
       "category": "world",
       "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on…",
+      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new campaign of airstrikes on Iran ear…",
       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
       "source": "The Guardian · World",
       "source_id": "guardian_world",
-      "published_at": "2027-01-02T00:48:25Z",
+      "published_at": "2027-01-02T02:14:50Z",
       "image_candidate": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=4193f78973679773446102f4e3f25319",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 72
+    },
+    {
+      "id": "rss-9763a877420db503",
+      "category": "world",
+      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its hottest day of the summer so…",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "source": "The Guardian · World",
+      "source_id": "guardian_world",
+      "published_at": "2027-01-02T01:52:09Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 72
@@ -102,18 +116,18 @@
       "importance_score": 72
     },
     {
-      "id": "rss-0f1d1b94c6bded7b",
+      "id": "rss-54328054c7c4e436",
       "category": "world",
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2027-01-01T22:20:53Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "source": "Al Jazeera English · News",
+      "source_id": "aljazeera_world",
+      "published_at": "2027-01-02T02:06:00Z",
+      "image_candidate": null,
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 72
+      "importance_score": 71
     },
     {
       "id": "rss-9ae870ad6ea85fe5",
@@ -258,7 +272,7 @@
     {
       "id": "rss-a54c7725cb83c457",
       "category": "world",
-      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "title": "Iran fires missiles after new joint US-Israeli attack",
       "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
       "source": "Al Jazeera English · News",
@@ -312,15 +326,15 @@
       "importance_score": 71
     },
     {
-      "id": "rss-78f9c108b1070969",
+      "id": "rss-0f1d1b94c6bded7b",
       "category": "world",
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "source": "Al Jazeera English · News",
-      "source_id": "aljazeera_world",
-      "published_at": "2027-01-01T22:32:50Z",
-      "image_candidate": null,
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · World",
+      "source_id": "bbc_world",
+      "published_at": "2027-01-01T22:20:53Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 71
@@ -396,20 +410,6 @@
       "importance_score": 71
     },
     {
-      "id": "rss-4af59a20ddcbb37e",
-      "category": "world",
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · World",
-      "source_id": "bbc_world",
-      "published_at": "2027-01-01T20:38:39Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 71
-    },
-    {
       "id": "rss-d69c4eb4108d94bd",
       "category": "ai",
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
@@ -466,20 +466,6 @@
       "importance_score": 69
     },
     {
-      "id": "rss-c661db02f408c7a1",
-      "category": "ai",
-      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "source": "Ars Technica",
-      "source_id": "ars_technica",
-      "published_at": "2027-01-01T14:11:07Z",
-      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 69
-    },
-    {
       "id": "rss-cf38c42d9f596266",
       "category": "finance",
       "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -492,6 +478,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 69
+    },
+    {
+      "id": "rss-c661db02f408c7a1",
+      "category": "ai",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "source_id": "ars_technica",
+      "published_at": "2027-01-01T14:11:07Z",
+      "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 68
     },
     {
       "id": "rss-64cff4f5d0de3b2e",
@@ -559,20 +559,6 @@
       "source_id": "bbc_business",
       "published_at": "2027-01-01T06:41:47Z",
       "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99da/live/bd630560-faf9-11f1-83aa-1be806eb3ef7.jpg",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 68
-    },
-    {
-      "id": "rss-68f5dd9c046f5ad2",
-      "category": "finance",
-      "title": "Could you be entitled to a £100 energy payment?",
-      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse of…",
-      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News · Business",
-      "source_id": "bbc_business",
-      "published_at": "2027-01-01T06:18:08Z",
-      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 68
@@ -928,6 +914,20 @@
       "importance_score": 68
     },
     {
+      "id": "rss-68f5dd9c046f5ad2",
+      "category": "finance",
+      "title": "Could you be entitled to a £100 energy payment?",
+      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse of…",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News · Business",
+      "source_id": "bbc_business",
+      "published_at": "2027-01-01T06:18:08Z",
+      "image_candidate": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 67
+    },
+    {
       "id": "rss-15372f75db46864e",
       "category": "finance",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -998,20 +998,6 @@
       "importance_score": 64
     },
     {
-      "id": "rss-6d27551caca93306",
-      "category": "ai",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch_ai",
-      "published_at": "2026-12-31T18:30:00Z",
-      "image_candidate": null,
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 64
-    },
-    {
       "id": "rss-ff1cccc66ffdeeb8",
       "category": "finance",
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -1038,6 +1024,20 @@
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 64
+    },
+    {
+      "id": "rss-6d27551caca93306",
+      "category": "ai",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch_ai",
+      "published_at": "2026-12-31T18:30:00Z",
+      "image_candidate": null,
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 63
     },
     {
       "id": "rss-a1dfd0cc104b248b",
@@ -1082,20 +1082,6 @@
       "importance_score": 63
     },
     {
-      "id": "rss-aab87a9478a559b3",
-      "category": "finance",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect th…",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "source": "The Guardian · US Business",
-      "source_id": "guardian_us_business",
-      "published_at": "2026-12-31T10:27:05Z",
-      "image_candidate": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
-      "weekly_research": false,
-      "provenance": "rss_link_time_verified; body_not_verified",
-      "importance_score": 63
-    },
-    {
       "id": "rss-697064f7e36e1e37",
       "category": "ai",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -1119,6 +1105,20 @@
       "source_id": "ars_technica",
       "published_at": "2026-12-31T12:00:03Z",
       "image_candidate": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
+      "weekly_research": false,
+      "provenance": "rss_link_time_verified; body_not_verified",
+      "importance_score": 62
+    },
+    {
+      "id": "rss-aab87a9478a559b3",
+      "category": "finance",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect th…",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "source": "The Guardian · US Business",
+      "source_id": "guardian_us_business",
+      "published_at": "2026-12-31T10:27:05Z",
+      "image_candidate": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
       "weekly_research": false,
       "provenance": "rss_link_time_verified; body_not_verified",
       "importance_score": 62
